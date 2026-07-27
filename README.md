@@ -7,7 +7,7 @@
 - 💼 المهارات والتقنيات:
 
 ### 🛠️ الأدوات والتقنيات (Skills & Tools)
-p<p align="left">
+<p align="left">
   <img src="https://skillicons.dev/icons?i=dotnet,-,cs,-,js,-,html,-,css,-,github,-,vscode,-,flutter" />
 </p>
 
