@@ -1,16 +1,29 @@
-## Hi there 👋
 
-<!--
-**Engineer-waleed-ali-al-loudhai/Engineer-waleed-ali-al-loudhai** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# 👋 أهلاً بك! انا [وليد]
 
-Here are some ideas to get you started:
+### 👨‍💻 نبذة عني
+- 🔭 أعمل حالياً على: **[مشروع متجر الكتروني]**
+- 🌱 أتعلم حالياً: **[لغات البرمجة(السي شارب والفلاتر والجافا)]**
+- 💼 المهارات والتقنيات:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ الأدوات والتقنيات (Skills & Tools)
+p<p align="left">
+  <img src="https://skillicons.dev/icons?i=dotnet,cs,js,html,css,github,vscode,flutter" />
+</p>
+
+---
+
+### 📊 إحصائياتي على GitHub
+
+<p align="center">
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=Engineer-waleed-ali-al-loudhai
+&show_icons=true&theme=radial" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Engineer-waleed-ali-al-loudhai
+&layout=compact&theme=radial" />
+</p>
+
+---
+
+### 📫 تواصل معي
+[<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>](https://linkedin.com/in/<sorry it is not available yet>)
+[<img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white"/>](https://wa.me/967778876903)
