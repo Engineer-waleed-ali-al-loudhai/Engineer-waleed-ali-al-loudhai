@@ -8,7 +8,7 @@
 
 ### 🛠️ الأدوات والتقنيات (Skills & Tools)
 p<p align="left">
-  <img src="https://skillicons.dev/icons?i=dotnet,cs,js,html,css,github,vscode,flutter" />
+  <img src="https://skillicons.dev/icons?i=dotnet,-,cs,-,js,-,html,-,css,-,github,-,vscode,-,flutter" />
 </p>
 
 ---
@@ -25,5 +25,6 @@ p<p align="left">
 ---
 
 ### 📫 تواصل معي
-[<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>](<sorry it is not available yet>/in/)
+
+
 [<img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white"/>](https://wa.me/967778876903)
