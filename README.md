@@ -16,7 +16,7 @@
 ### 📊 إحصائياتي على GitHub
 
 <p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=Engineer-waleed-ali-al-loudhai
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=waleed-ali-al-loudhai
 &show_icons=true&theme=radial" />
   <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Engineer-waleed-ali-al-loudhai
 &layout=compact&theme=radial" />
